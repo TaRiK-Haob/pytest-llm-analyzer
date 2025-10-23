@@ -1,5 +1,9 @@
 # pytest-llm-analyzer
+A pytest results analyzer with llm.
 
+--- 
+
+## 功能：
 1. 报告摘要生成
 自动生成 pytest 执行的整体摘要，包括通过率、失败数、平均执行时间等。
 2. 失败用例语义分析
@@ -15,5 +19,6 @@ Test case: test_login_with_invalid_token
 通过 ast 或 inspect 获取失败函数源码，连同 traceback 一起输入 LLM，提高分析准确性。
 4. 测试建议生成
 LLM 根据失败模式给出新测试用例建议（如边界条件、异常输入）。
+
 5. 历史趋势对比（进阶）
 比较多次运行的报告，检测“新出现的失败”、“已修复用例”，自动生成变更摘要。
